@@ -3,7 +3,7 @@
 A small two-wheel robot that stands upright on its own. It is like balancing a broom on your hand: the robot leans, and the wheels drive under it to catch it. I wanted to design the whole thing myself: the body, the wiring and the code. An MPU6050 measures how far the robot is leaning, and an Arduino Nano turns that angle into motor speed with a PID controller. Both wheels drive through a TB6612FNG motor driver, forward when it leans forward and backward when it leans back. The body is a three-layer frame (battery at the bottom, electronics in the middle, the Nano on top) that I'm building for 3D printing. I'm building it to learn how CAD, electronics and control code work together on a small robot.
 
 ## Status
-The CAD, the circuit plan and the code are done. The cad is not final . The robot is not built yet and the code has not run on real hardware, so every number in the code (Kp, Ki, Kd, the balance angle) is a starting guess. The first version of the chassis is based on a photo of a similar robot.
+The circuit plan and the code are done. The cad is not final . The robot is not built yet and the code has not run on real hardware, so every number in the code (Kp, Ki, Kd, the balance angle) is a starting guess. The first version of the chassis is based on a photo of a similar robot.
 
 ### Known CAD problems
 1. Motor and wheel placement is wrong. In chassis-dummies.step the motors sit past the front and back of the plate and the wheels are small discs with their axis pointing the wrong way. The motors need to sit on the left and right sides with the wheel axis pointing left to right, and the wheels need to be 65 mm across. I will fix this once I have the real motors.
