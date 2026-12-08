@@ -20,6 +20,8 @@ The circuit plan and the code are done. The cad is not final . The robot is not 
 
 ## Bill Of Materials
 
+The list includes one spare MPU6050, driver, buck converter and motor, because the robot will fall a lot while tuning.
+
 Full list with prices, links and the total cost is in [`BOM.csv`](BOM.csv).
 
 ## Circuit Diagram
