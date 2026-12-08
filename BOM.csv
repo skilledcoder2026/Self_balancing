@@ -3,15 +3,15 @@ Component,Qty,Unit price (USD),Line total (USD),Purpose,Link
 Mini-USB cable for the Nano (1 m),1,0.44,0.44,Uploads code and powers the Nano on the bench,https://robocraze.com/products/mini-usb-cable-1-metre
 MPU6050 (GY-521) gyro and accelerometer module,1,1.55,1.55,Measures how far the robot is leaning,https://probots.co.in/mpu6050-6dof-imu-sensor-module-gyroscope-accelerometer-gy521.html
 TB6612FNG motor driver module,1,1.6,1.6,Drives the left and right motors with little wasted power,https://robocraze.com/products/tb6612fng-dual-dc-motor-driver
-TT gear motor with 65 mm rubber wheel,2,2.59,5.18,Drive wheels; both turn the same way to catch the lean,https://colgroad.com/product/tt-gear-motor-with-65mm-rubber-wheel
-"Adjustable buck converter (MP1584, 3A)",1,0.62,0.62,Steps the battery down to a steady 6V for the motors,https://www.rytronics.in/product/mini-mp1584-dc-dc-3a-adjustable-buck-module/
+TT gear motor with 65 mm rubber wheel,2,2.8,5.6,Drive wheels; both turn the same way to catch the lean,https://colgroad.com/product/tt-gear-motor-with-65mm-rubber-wheel
+"Adjustable buck converter (MP1584, 3A)",1,1,1,Steps the battery down to a steady 6V for the motors,https://www.rytronics.in/product/mini-mp1584-dc-dc-3a-adjustable-buck-module/
 6 x AA battery holder with DC jack,1,0.93,0.93,Holds the six cells (about 9V in series),https://zbotic.in/product/6-x-1-5v-aa-battery-holder-with-dc-2-1-power-jack/
 AA alkaline cell,6,0.21,1.26,"Battery power (alkaline, not zinc)",https://robocraze.com/products/aa-battery
-"Sub-miniature toggle switch, 3A (pack of 5)",1,0.72,0.72,Main on/off switch on the battery positive wire,https://robocraze.com/products/sub-miniature-toggle-switchpack-of-5
-"Capacitor kit (100 uF, 10 uF, 0.1 uF)",1,2.07,2.07,"Smooths the motor supply and 5V line, and suppresses motor noise",https://www.theengineerstore.in/products/orange-500pcs-0-1uf-1000uf-plug-in-electrolytic-capacitor-kit
+"Sub-miniature toggle switch, 3A (pack of 5)",1,0.8,0.8,Main on/off switch on the battery positive wire,https://robocraze.com/products/sub-miniature-toggle-switchpack-of-5
+"Capacitor kit (100 uF, 10 uF, 0.1 uF)",1,2.5,2.5,"Smooths the motor supply and 5V line, and suppresses motor noise",https://www.theengineerstore.in/products/orange-500pcs-0-1uf-1000uf-plug-in-electrolytic-capacitor-kit
 Breadboard (400 points),1,0.73,0.73,Test the wiring before soldering,https://probots.co.in/breadboard-for-electronics-solderless-prototyping-400-points.html
 "Jumper wires, male to male, 40 pcs",1,0.62,0.62,Temporary connections while testing,https://probots.co.in/male-to-male-jumper-wires-40-pcs-20-cm.html
-"Silicone wire 22AWG (red, 2 m)",1,0.37,0.37,Positive power and motor wiring,https://zbotic.in/product/22awg-extrasoft-silicone-wirecolor-red-pack-of-2/
+"Silicone wire 22AWG (red, 2 m)",1,0.5,0.5,Positive power and motor wiring,https://zbotic.in/product/22awg-extrasoft-silicone-wirecolor-red-pack-of-2/
 "Silicone wire 22AWG (black, 2 m)",1,0.37,0.37,Ground and motor wiring,https://zbotic.in/product/22awg-extrasoft-silicone-wirecolor-red-pack-of-2/
 "Male header pins, 1x40",1,0.21,0.21,"Soldered onto the MPU6050, which ships without them",https://www.theengineerstore.in/products/40x1-pin-2-54mm-pitch-male-berg-strip
 M3 x 10 mm screws,1,1.04,1.04,Boards and mounts on the chassis,https://www.amazon.in/Rpi-shop-Phillip-Phillips-Quantity/dp/B08FG7DL3T/
@@ -22,7 +22,7 @@ Digital multimeter (DT830D),1,1.85,1.85,Sets the buck converter to 6V and checks
 "Soldering iron kit (iron, stand, solder, wick)",1,5.17,5.17,Joins wires and header pins,https://robocraze.com/products/noel-7-in-1-soldering-iron-kit-25w-gold
 Digital vernier caliper,1,6.93,6.93,Measures every part before finalising the CAD,https://robocraze.com/products/gripx-digital-vernier-caliper-electronic-measuring-tool
 Spare MPU6050 (GY-521) module,1,1.55,1.55,Spare in case the first one is damaged in a fall,https://probots.co.in/mpu6050-6dof-imu-sensor-module-gyroscope-accelerometer-gy521.html
-Spare TB6612FNG motor driver module,1,1.6,1.6,"Spare driver, since wiring mistakes can burn it",https://robocraze.com/products/tb6612fng-dual-dc-motor-driver
+Spare TB6612FNG motor driver module,1,1.8,1.8,"Spare driver, since wiring mistakes can burn it",https://robocraze.com/products/tb6612fng-dual-dc-motor-driver
 Spare MP1584 buck converter,1,0.62,0.62,Spare in case it is set to the wrong voltage,https://www.rytronics.in/product/mini-mp1584-dc-dc-3a-adjustable-buck-module/
 Spare TT gear motor with 65 mm wheel,1,2.59,2.59,"Spare motor, since a falling robot can strip the gears",https://colgroad.com/product/tt-gear-motor-with-65mm-rubber-wheel
 M3 nuts (pack),1,1.04,1.04,Fasten the M3 screws on the chassis posts and plates,https://www.amazon.in/Rpi-shop-tensile-Machine-Quantity/dp/B07XY5YXKD
