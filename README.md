@@ -16,30 +16,8 @@ The CAD, the circuit plan and the code are done. The robot is not built yet and 
 
 ## Bill Of Materials
 
-| Component | Qty | Purpose | Purchase link |
-|---|---|---|---|
-| Arduino Nano (CH340, soldered) | 1 | Main controller: reads the MPU6050, runs the PID code, drives the motor driver | https://probots.co.in/arduino-nano-v3-atmega328p-ch340-mini-usb.html |
-| Mini-USB cable for the Nano | 1 | Uploads code and powers the board on the bench | https://robocraze.com/products/mini-usb-cable-1-metre |
-| MPU6050 (GY-521) gyro and accelerometer module | 1 | Measures how far the robot is leaning | https://probots.co.in/mpu6050-6dof-imu-sensor-module-gyroscope-accelerometer-gy521.html |
-| TB6612FNG motor driver module | 1 | Drives the left and right motors and wastes far less power than an L298N | https://robocraze.com/products/tb6612fng-dual-dc-motor-driver |
-| TT gear motor with 65 mm rubber wheel | 2 | Drive wheels, both turn the same way to catch the lean | https://colgroad.com/product/tt-gear-motor-with-65mm-rubber-wheel |
-| Adjustable buck converter (MP1584, 3A) | 1 | Steps the battery down to a steady 6V for the motors | https://www.rytronics.in/product/mini-mp1584-dc-dc-3a-adjustable-buck-module/ |
-| 6 x AA battery holder with DC jack | 1 | Holds the six cells (about 9V in series) | https://zbotic.in/product/6-x-1-5v-aa-battery-holder-with-dc-2-1-power-jack/) |
-| AA alkaline cells | 6 | Battery power (buy alkaline, not zinc) | https://robocraze.com/products/aa-battery |
-| Sub-miniature SPDT toggle switch, 3A (pack of 5) | 1 | Main on/off switch on the battery positive wire | https://robocraze.com/products/sub-miniature-toggle-switchpack-of-5 |
-| Capacitor kit (needs 100 uF, 10 uF and 0.1 uF) | 1 | 100 uF on the motor supply, 10 uF on the 5V line, 0.1 uF at the MPU6050 and across each motor | (https://www.theengineerstore.in/products/orange-500pcs-0-1uf-1000uf-plug-in-electrolytic-capacitor-kit |
-| Breadboard (400 points) | 1 | Test the wiring before soldering | https://probots.co.in/breadboard-for-electronics-solderless-prototyping-400-points.html |
-| Jumper wires, male to male, 40 pcs | 1 | Test wiring | https://probots.co.in/male-to-male-jumper-wires-40-pcs-20-cm.html |
-| Silicone wire 22AWG (buy red and black) | 1 | Power and motor wiring | https://zbotic.in/product/22awg-extrasoft-silicone-wirecolor-red-pack-of-2/ |
-| Male header pins, 1x40 | 1 strip | The MPU6050 comes with headers that are not soldered on | https://www.theengineerstore.in/products/40x1-pin-2-54mm-pitch-male-berg-strip |
-| M3 x 10 mm screws | 1 pack | Boards and mounts on the chassis | https://www.amazon.in/Rpi-shop-Phillip-Phillips-Quantity/dp/B08FG7DL3T/ |
-| Nylon cable ties, 100 mm | 10 | Hold the battery holder and the motors | https://probots.co.in/100mm-length-2-5mm-width-nylon-cable-tie-tag-white.html |
-| Heat shrink tubing set | 1 set | Cover soldered joints | https://zbotic.in/product/colorful-heat-shrink-tubing-insulation-set-168pcs/ |
-| PLA filament, 1.75 mm, 1 kg | 1 | The chassis, only if you print it yourself | https://www.theengineerstore.in/products/1-75mm-natural-pla-filament-1kg |
-| Digital multimeter (DT830D) | 1 | Set the buck converter to 6V, check for shorts | https://robocraze.com/products/digital-multimeter |
-| Soldering iron kit (iron, stand, solder, wick) | 1 | Joins wires and header pins | https://robocraze.com/products/noel-7-in-1-soldering-iron-kit-25w-gold |
-| Wire cutter and stripper (included in the soldering kit) | 1 | Prepares the wires | https://robocraze.com/products/noel-7-in-1-soldering-iron-kit-25w-gold |
-| Digital vernier caliper | 1 | Measure every part before finalising the CAD | https://robocraze.com/products/gripx-digital-vernier-caliper-electronic-measuring-tool |
+Full list with prices, links and the total cost is in [`BOM.csv`](BOM.csv).
+
 ## Circuit Diagram
 <img width="656" height="431" alt="Screenshot 2026-11-21 at 5 35 49 PM" src="https://github.com/user-attachments/assets/43ef5cf8-55d7-405f-9927-9880c0ba4466" />
 
@@ -101,7 +79,7 @@ This is the order I plan to build it in. I haven't done it yet, so it may change
 10. Test with the wheels lifted off the ground. Both wheels should turn the same way when I tilt the robot. If one turns the wrong way, change `LEFT_DIR` or `RIGHT_DIR` in the code.
 
 ## Calibration
-1. Upload `self_balancing.ino`, hold the robot still for the first 3 seconds, then let it go. The code measures the gyro's resting drift during that time.
+1. Upload `selfbalancing.ino`, hold the robot still for the first 3 seconds, then let it go. The code measures the gyro's resting drift during that time.
 2. Start with Ki and Kd at 0. Raise Kp until the robot starts to oscillate, then back off a little.
 3. Raise Kd until the wobble calms down.
 4. Add a small Ki at the end to stop the slow drift in one direction.
