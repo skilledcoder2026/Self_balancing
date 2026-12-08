@@ -5,6 +5,10 @@ A small two-wheel robot that stands upright on its own. It is like balancing a b
 ## Status
 The CAD, the circuit plan and the code are done. The robot is not built yet and the code has not run on real hardware, so every number in the code (Kp, Ki, Kd, the balance angle) is a starting guess. The first version of the chassis is based on a photo of a similar robot. I imported it into Fusion 360 and I'm checking and fixing the sizes against my real parts.
 
+### Known CAD problems
+1. Motor and wheel placement is wrong. In chassis-dummies.step the motors sit past the front and back of the plate and the wheels are small discs with their axis pointing the wrong way. The motors need to sit on the left and right sides with the wheel axis pointing left to right, and the wheels need to be 65 mm across. I will fix this once I have the real motors.
+2. The battery box is the wrong size. The dummy is 49 x 58 mm, but the flat 6 x AA holder in the BOM is about 92 x 56 x 15 mm, which is longer than the 90 mm plate. The plate will have to be resized, or I will switch to a different holder.
+
 ## Built With
 - Arduino Nano (CH340 clone)
 - MPU6050 (GY-521) gyroscope and accelerometer module
