@@ -13,7 +13,6 @@ The CAD, the circuit plan and the code are done. The robot is not built yet and 
 - 6 x AA cells with a buck converter set to 6V for the motors
 - Fusion 360 for the chassis, Arduino IDE for the code
 
-## Bill Of Materials
 
 ## Bill Of Materials
 
