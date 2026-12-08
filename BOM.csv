@@ -21,5 +21,11 @@ Heat shrink tubing set,1,4.54,4.54,Insulates soldered joints,https://zbotic.in/p
 Digital multimeter (DT830D),1,1.85,1.85,Sets the buck converter to 6V and checks for shorts,https://robocraze.com/products/digital-multimeter
 "Soldering iron kit (iron, stand, solder, wick)",1,5.17,5.17,Joins wires and header pins,https://robocraze.com/products/noel-7-in-1-soldering-iron-kit-25w-gold
 Digital vernier caliper,1,6.93,6.93,Measures every part before finalising the CAD,https://robocraze.com/products/gripx-digital-vernier-caliper-electronic-measuring-tool
-Shipping from several shops (estimate),1,6.0,6.0,Delivery cost from several shops,
-TOTAL,,,55.99,,
+Spare MPU6050 (GY-521) module,1,1.55,1.55,Spare in case the first one is damaged in a fall,https://probots.co.in/mpu6050-6dof-imu-sensor-module-gyroscope-accelerometer-gy521.html
+Spare TB6612FNG motor driver module,1,1.6,1.6,"Spare driver, since wiring mistakes can burn it",https://robocraze.com/products/tb6612fng-dual-dc-motor-driver
+Spare MP1584 buck converter,1,0.62,0.62,Spare in case it is set to the wrong voltage,https://www.rytronics.in/product/mini-mp1584-dc-dc-3a-adjustable-buck-module/
+Spare TT gear motor with 65 mm wheel,1,2.59,2.59,"Spare motor, since a falling robot can strip the gears",https://colgroad.com/product/tt-gear-motor-with-65mm-rubber-wheel
+M3 nuts (pack),1,1.04,1.04,Fasten the M3 screws on the chassis posts and plates,https://www.amazon.in/Rpi-shop-tensile-Machine-Quantity/dp/B07XY5YXKD
+Double-sided foam tape,1,1.5,1.5,Holds the MPU6050 flat and firm on the middle plate,
+Shipping from several shops (estimate),1,11.10,11.10,Delivery cost from several shops,
+TOTAL,,,69.99,,
